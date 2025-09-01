@@ -4,7 +4,7 @@ Instruksi cara menjalankan Aplikasi :
 3. Install dependencies : npm install
 4. Jalankan aplikasi : npm start
 
-Penjelasan singkat aplikasi Kopiu Nusantara :
+Penjelasan singkat aplikasi Kopi Nusantara :
 Aplikasi Kopi Nusantara adalah sebuah platform web sederhana yang menyediakan informasi dan layanan pemesanan kopi. Aplikasi ini terdiri dari tiga halaman utama diantaranya :
 1. Home : Halaman home yang memperkenalkan Kopi Nusantara dan mengajak pengguna/User untuk menjelajahi produk kopi yang tersedia
 2. Products : Halaman pemesanan kopi, dimana pengguna dapat mencari menu kopi, mengisi data pemesanan, jumlah pesanan, dan catatan khusus sebelum menambahkan pesanan
